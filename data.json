@@ -1,67 +1,13 @@
 {
-  "spot": 658.15,
+  "spot": 670.01,
   "confluence": [
     {
-      "strike": 650.0,
-      "tags": "0DTE PW + Gamma Flip + Top 10 GEX + Top 10 GEX + Top 10 GEX + HVL",
-      "score": 6,
-      "type": "FLIP"
-    },
-    {
-      "strike": 660.0,
-      "tags": "0DTE CW + Gamma Flip + Top 10 GEX + HVL",
-      "score": 4,
-      "type": "FLIP"
-    },
-    {
-      "strike": 655.0,
-      "tags": "Gamma Flip + Top 10 GEX + HVL + Intraday",
-      "score": 4,
-      "type": "FLIP"
-    },
-    {
-      "strike": 665.0,
-      "tags": "Agg CW + Gamma Flip + Top 10 GEX + Top 10 GEX",
-      "score": 4,
-      "type": "FLIP"
-    },
-    {
-      "strike": 659.0,
-      "tags": "Gamma Flip + HVL + Intraday",
-      "score": 3,
-      "type": "FLIP"
-    },
-    {
-      "strike": 640.0,
-      "tags": "Gamma Flip + Top 10 GEX + HVL",
-      "score": 3,
-      "type": "FLIP"
-    },
-    {
-      "strike": 635.0,
-      "tags": "Agg PW + Gamma Flip + Top 10 GEX",
-      "score": 3,
-      "type": "FLIP"
-    },
-    {
-      "strike": 657.0,
-      "tags": "Gamma Flip + Intraday",
+      "strike": 400.0,
+      "tags": "Max Pain + Min D1",
       "score": 2,
-      "type": "FLIP"
-    },
-    {
-      "strike": 662.0,
-      "tags": "Gamma Flip + Intraday",
-      "score": 2,
-      "type": "FLIP"
-    },
-    {
-      "strike": 651.0,
-      "tags": "Gamma Flip + Intraday",
-      "score": 2,
-      "type": "FLIP"
+      "type": "NEUTRAL"
     }
   ],
-  "updated": "03:24:43",
+  "updated": "11:29:16",
   "is_0dte": true
 }
