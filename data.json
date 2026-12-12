@@ -1,43 +1,67 @@
 {
-  "spot": 632.6,
+  "spot": 640.57,
   "confluence": [
     {
-      "strike": 633.0,
-      "tags": "0DTE CW + Agg CW + Top 10 GEX + Top 10 GEX + Top 10 GEX + Top 10 GEX + Top 10 GEX",
-      "score": 7,
-      "type": "CALL"
+      "strike": 650.0,
+      "tags": "Agg CW + Gamma Flip + Top 10 GEX + Top 10 GEX + HVL",
+      "score": 5,
+      "type": "FLIP"
     },
     {
-      "strike": 632.0,
-      "tags": "0DTE PW + Agg PW + Top 10 GEX",
-      "score": 3,
-      "type": "PUT"
-    },
-    {
-      "strike": 634.0,
-      "tags": "Top 10 GEX + Top 10 GEX",
-      "score": 2,
-      "type": "CALL"
+      "strike": 640.0,
+      "tags": "Agg PW + Gamma Flip + Top 10 GEX + HVL",
+      "score": 4,
+      "type": "FLIP"
     },
     {
       "strike": 635.0,
-      "tags": "Top 10 GEX + HVL",
-      "score": 2,
-      "type": "CALL"
+      "tags": "Gamma Flip + Top 10 GEX + HVL",
+      "score": 3,
+      "type": "FLIP"
     },
     {
-      "strike": 365.0,
-      "tags": "Gamma Flip + Gamma Flip",
+      "strike": 630.0,
+      "tags": "Gamma Flip + Top 10 GEX + HVL",
+      "score": 3,
+      "type": "FLIP"
+    },
+    {
+      "strike": 660.0,
+      "tags": "Gamma Flip + Max Pain + Top 10 GEX",
+      "score": 3,
+      "type": "FLIP"
+    },
+    {
+      "strike": 620.0,
+      "tags": "Gamma Flip + Top 10 GEX + HVL",
+      "score": 3,
+      "type": "FLIP"
+    },
+    {
+      "strike": 500.0,
+      "tags": "Gamma Flip + Gamma Flip + Min D1",
+      "score": 3,
+      "type": "FLIP"
+    },
+    {
+      "strike": 639.0,
+      "tags": "Gamma Flip + Intraday",
       "score": 2,
       "type": "FLIP"
     },
     {
-      "strike": 220.0,
-      "tags": "Gamma Flip + Min D1",
+      "strike": 643.0,
+      "tags": "Gamma Flip + Intraday",
+      "score": 2,
+      "type": "FLIP"
+    },
+    {
+      "strike": 637.0,
+      "tags": "Gamma Flip + Intraday",
       "score": 2,
       "type": "FLIP"
     }
   ],
-  "updated": "06:18:38",
-  "is_0dte": true
+  "updated": "06:16:43",
+  "is_0dte": false
 }
