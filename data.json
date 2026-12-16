@@ -1,49 +1,67 @@
 {
-  "spot": 626.53,
+  "spot": 638.94,
   "confluence": [
     {
-      "strike": 627.0,
-      "tags": "0DTE CW + Agg CW + Top 10 GEX + Top 10 GEX + Top 10 GEX + Top 10 GEX",
+      "strike": 640.0,
+      "tags": "0DTE CW + Agg CW + Top 10 GEX + Top 10 GEX + Top 10 GEX + HVL",
       "score": 6,
       "type": "CALL"
     },
     {
-      "strike": 625.0,
-      "tags": "0DTE PW + Agg PW + Top 10 GEX",
+      "strike": 630.0,
+      "tags": "Agg PW + Gamma Flip + Top 10 GEX + HVL",
+      "score": 4,
+      "type": "FLIP"
+    },
+    {
+      "strike": 637.0,
+      "tags": "0DTE PW + Gamma Flip + Intraday",
       "score": 3,
-      "type": "PUT"
-    },
-    {
-      "strike": 633.0,
-      "tags": "HVL + Intraday",
-      "score": 2,
-      "type": "NEUTRAL"
-    },
-    {
-      "strike": 620.0,
-      "tags": "Top 10 GEX + HVL",
-      "score": 2,
-      "type": "CALL"
+      "type": "FLIP"
     },
     {
       "strike": 635.0,
-      "tags": "HVL + Intraday",
-      "score": 2,
-      "type": "NEUTRAL"
+      "tags": "Gamma Flip + Top 10 GEX + HVL",
+      "score": 3,
+      "type": "FLIP"
     },
     {
-      "strike": 640.0,
-      "tags": "Top 10 GEX + HVL",
-      "score": 2,
-      "type": "CALL"
+      "strike": 590.0,
+      "tags": "Gamma Flip + Gamma Flip + Min D1",
+      "score": 3,
+      "type": "FLIP"
     },
     {
-      "strike": 365.0,
-      "tags": "Gamma Flip + Gamma Flip",
+      "strike": 639.0,
+      "tags": "Gamma Flip + Intraday",
+      "score": 2,
+      "type": "FLIP"
+    },
+    {
+      "strike": 638.0,
+      "tags": "Gamma Flip + Intraday",
+      "score": 2,
+      "type": "FLIP"
+    },
+    {
+      "strike": 636.0,
+      "tags": "Gamma Flip + Intraday",
+      "score": 2,
+      "type": "FLIP"
+    },
+    {
+      "strike": 634.0,
+      "tags": "Gamma Flip + HVL",
+      "score": 2,
+      "type": "FLIP"
+    },
+    {
+      "strike": 633.0,
+      "tags": "Gamma Flip + HVL",
       "score": 2,
       "type": "FLIP"
     }
   ],
-  "updated": "06:14:26",
+  "updated": "21:28:42",
   "is_0dte": true
 }
