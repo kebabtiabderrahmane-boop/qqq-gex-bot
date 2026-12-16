@@ -1,27 +1,39 @@
 {
-  "spot": 631.8,
+  "spot": 626.53,
   "confluence": [
     {
-      "strike": 632.0,
+      "strike": 627.0,
       "tags": "0DTE CW + Agg CW + Top 10 GEX + Top 10 GEX + Top 10 GEX + Top 10 GEX",
       "score": 6,
       "type": "CALL"
     },
     {
-      "strike": 630.0,
+      "strike": 625.0,
       "tags": "0DTE PW + Agg PW + Top 10 GEX",
       "score": 3,
       "type": "PUT"
     },
     {
-      "strike": 635.0,
-      "tags": "Top 10 GEX + HVL + Intraday",
-      "score": 3,
+      "strike": 633.0,
+      "tags": "HVL + Intraday",
+      "score": 2,
+      "type": "NEUTRAL"
+    },
+    {
+      "strike": 620.0,
+      "tags": "Top 10 GEX + HVL",
+      "score": 2,
       "type": "CALL"
     },
     {
-      "strike": 660.0,
-      "tags": "Max Pain + Top 10 GEX",
+      "strike": 635.0,
+      "tags": "HVL + Intraday",
+      "score": 2,
+      "type": "NEUTRAL"
+    },
+    {
+      "strike": 640.0,
+      "tags": "Top 10 GEX + HVL",
       "score": 2,
       "type": "CALL"
     },
@@ -30,14 +42,8 @@
       "tags": "Gamma Flip + Gamma Flip",
       "score": 2,
       "type": "FLIP"
-    },
-    {
-      "strike": 225.0,
-      "tags": "Gamma Flip + Min D1",
-      "score": 2,
-      "type": "FLIP"
     }
   ],
-  "updated": "10:27:08",
+  "updated": "06:14:26",
   "is_0dte": true
 }
