@@ -1,67 +1,67 @@
 {
-  "spot": 667.39,
+  "spot": 674.08,
   "confluence": [
     {
-      "strike": 660.0,
-      "tags": "Agg PW + Gamma Flip + Top 10 GEX + Top 10 GEX + HVL",
-      "score": 5,
+      "strike": 665.0,
+      "tags": "0DTE PW + Agg PW + Gamma Flip + Top 10 GEX + Top 10 GEX + HVL + Intraday",
+      "score": 7,
       "type": "FLIP"
     },
     {
-      "strike": 665.0,
-      "tags": "Top 10 GEX + Top 10 GEX + HVL",
-      "score": 3,
+      "strike": 680.0,
+      "tags": "0DTE CW + Agg CW + Top 10 GEX + Top 10 GEX",
+      "score": 4,
       "type": "CALL"
+    },
+    {
+      "strike": 675.0,
+      "tags": "Gamma Flip + Top 10 GEX + HVL",
+      "score": 3,
+      "type": "FLIP"
     },
     {
       "strike": 670.0,
-      "tags": "Agg CW + Gamma Flip + Top 10 GEX",
+      "tags": "Gamma Flip + Top 10 GEX + HVL",
       "score": 3,
       "type": "FLIP"
     },
     {
-      "strike": 655.0,
-      "tags": "Gamma Flip + Top 10 GEX + Intraday",
+      "strike": 660.0,
+      "tags": "Gamma Flip + Max Pain + Top 10 GEX",
       "score": 3,
       "type": "FLIP"
     },
     {
-      "strike": 668.0,
-      "tags": "0DTE CW + Top 10 GEX",
-      "score": 2,
-      "type": "CALL"
+      "strike": 500.0,
+      "tags": "Gamma Flip + Gamma Flip + Min D1",
+      "score": 3,
+      "type": "FLIP"
     },
     {
-      "strike": 666.0,
-      "tags": "HVL + Intraday",
-      "score": 2,
-      "type": "NEUTRAL"
-    },
-    {
-      "strike": 664.0,
+      "strike": 674.0,
       "tags": "Gamma Flip + HVL",
       "score": 2,
       "type": "FLIP"
     },
     {
-      "strike": 675.0,
-      "tags": "Gamma Flip + Top 10 GEX",
-      "score": 2,
-      "type": "FLIP"
-    },
-    {
-      "strike": 658.0,
+      "strike": 673.0,
       "tags": "Gamma Flip + Intraday",
       "score": 2,
       "type": "FLIP"
     },
     {
-      "strike": 656.0,
-      "tags": "Gamma Flip + Max Pain",
+      "strike": 676.0,
+      "tags": "Gamma Flip + HVL",
+      "score": 2,
+      "type": "FLIP"
+    },
+    {
+      "strike": 672.0,
+      "tags": "Gamma Flip + Intraday",
       "score": 2,
       "type": "FLIP"
     }
   ],
-  "updated": "21:59:17",
+  "updated": "17:56:55",
   "is_0dte": true
 }
