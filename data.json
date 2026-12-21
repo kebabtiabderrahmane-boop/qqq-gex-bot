@@ -1,10 +1,10 @@
 {
-  "spot": 677.9,
+  "spot": 677.99,
   "confluence": [
     {
-      "strike": 677.0,
-      "tags": "Gamma Flip + Top 10 GEX + HVL + Intraday + Intraday",
-      "score": 5,
+      "strike": 678.0,
+      "tags": "0DTE CW + Agg CW + Gamma Flip + Top 10 GEX + HVL + Intraday",
+      "score": 6,
       "type": "FLIP"
     },
     {
@@ -14,54 +14,54 @@
       "type": "FLIP"
     },
     {
-      "strike": 678.0,
-      "tags": "0DTE CW + Agg CW + Gamma Flip + Top 10 GEX",
-      "score": 4,
-      "type": "FLIP"
-    },
-    {
-      "strike": 680.0,
-      "tags": "Gamma Flip + Top 10 GEX + Top 10 GEX + Top 10 GEX",
-      "score": 4,
-      "type": "FLIP"
-    },
-    {
       "strike": 670.0,
+      "tags": "Gamma Flip + Top 10 GEX + Top 10 GEX + Intraday",
+      "score": 4,
+      "type": "FLIP"
+    },
+    {
+      "strike": 677.0,
       "tags": "Gamma Flip + Top 10 GEX + HVL",
       "score": 3,
       "type": "FLIP"
     },
     {
-      "strike": 660.0,
-      "tags": "Gamma Flip + Max Pain + Top 10 GEX",
-      "score": 3,
-      "type": "FLIP"
-    },
-    {
-      "strike": 500.0,
-      "tags": "Gamma Flip + Gamma Flip + Min D1",
-      "score": 3,
-      "type": "FLIP"
-    },
-    {
       "strike": 679.0,
+      "tags": "Gamma Flip + Top 10 GEX + Intraday",
+      "score": 3,
+      "type": "FLIP"
+    },
+    {
+      "strike": 676.0,
+      "tags": "Gamma Flip + HVL + Intraday",
+      "score": 3,
+      "type": "FLIP"
+    },
+    {
+      "strike": 674.0,
+      "tags": "Gamma Flip + Top 10 GEX + HVL",
+      "score": 3,
+      "type": "FLIP"
+    },
+    {
+      "strike": 680.0,
       "tags": "Gamma Flip + Top 10 GEX",
       "score": 2,
       "type": "FLIP"
     },
     {
-      "strike": 676.0,
-      "tags": "Gamma Flip + HVL",
+      "strike": 681.0,
+      "tags": "Gamma Flip + Top 10 GEX",
       "score": 2,
       "type": "FLIP"
     },
     {
-      "strike": 674.0,
-      "tags": "Gamma Flip + HVL",
+      "strike": 673.0,
+      "tags": "Gamma Flip + Intraday",
       "score": 2,
       "type": "FLIP"
     }
   ],
-  "updated": "21:33:04",
+  "updated": "21:23:51",
   "is_0dte": true
 }
