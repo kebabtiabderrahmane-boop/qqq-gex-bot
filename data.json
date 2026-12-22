@@ -1,20 +1,26 @@
 {
-  "spot": 668.34,
+  "spot": 669.19,
   "confluence": [
     {
       "strike": 670.0,
-      "tags": "0DTE CW + Agg CW + Gamma Flip + Top 10 GEX + Top 10 GEX + Top 10 GEX + Top 10 GEX + Top 10 GEX + HVL",
-      "score": 9,
-      "type": "FLIP"
+      "tags": "0DTE CW + Agg CW + Top 10 GEX + Top 10 GEX + Top 10 GEX + Top 10 GEX + Top 10 GEX + HVL",
+      "score": 8,
+      "type": "CALL"
     },
     {
-      "strike": 665.0,
-      "tags": "Agg PW + Gamma Flip + Top 10 GEX + HVL + Intraday",
+      "strike": 669.0,
+      "tags": "0DTE PW + Agg PW + Gamma Flip + Top 10 GEX + Intraday",
       "score": 5,
       "type": "FLIP"
     },
     {
       "strike": 668.0,
+      "tags": "Gamma Flip + HVL + Intraday",
+      "score": 3,
+      "type": "FLIP"
+    },
+    {
+      "strike": 667.0,
       "tags": "Gamma Flip + HVL + Intraday",
       "score": 3,
       "type": "FLIP"
@@ -26,42 +32,36 @@
       "type": "FLIP"
     },
     {
+      "strike": 665.0,
+      "tags": "Gamma Flip + Top 10 GEX + HVL",
+      "score": 3,
+      "type": "FLIP"
+    },
+    {
       "strike": 664.0,
       "tags": "Gamma Flip + Top 10 GEX + Intraday",
       "score": 3,
       "type": "FLIP"
     },
     {
-      "strike": 663.0,
-      "tags": "0DTE PW + Gamma Flip + Top 10 GEX",
-      "score": 3,
-      "type": "FLIP"
-    },
-    {
-      "strike": 669.0,
-      "tags": "Gamma Flip + Intraday",
-      "score": 2,
-      "type": "FLIP"
-    },
-    {
-      "strike": 667.0,
-      "tags": "Gamma Flip + HVL",
-      "score": 2,
-      "type": "FLIP"
-    },
-    {
       "strike": 675.0,
-      "tags": "Gamma Flip + Top 10 GEX",
+      "tags": "Top 10 GEX + Top 10 GEX",
+      "score": 2,
+      "type": "CALL"
+    },
+    {
+      "strike": 653.0,
+      "tags": "Gamma Flip + Max Pain",
       "score": 2,
       "type": "FLIP"
     },
     {
-      "strike": 660.0,
-      "tags": "Gamma Flip + Top 10 GEX",
+      "strike": 630.0,
+      "tags": "Gamma Flip + Min D1",
       "score": 2,
       "type": "FLIP"
     }
   ],
-  "updated": "19:46:03",
+  "updated": "23:58:34",
   "is_0dte": true
 }
