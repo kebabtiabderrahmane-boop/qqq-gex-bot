@@ -1,52 +1,46 @@
 {
-  "spot": 680.84,
+  "spot": 678.67,
   "confluence": [
     {
-      "strike": 680.0,
-      "tags": "Agg PW + Gamma Flip + Top 10 GEX + Top 10 GEX + Top 10 GEX + HVL + Intraday",
+      "strike": 678.0,
+      "tags": "0DTE PW + Agg PW + Gamma Flip + Top 10 GEX + Top 10 GEX + HVL + Intraday",
       "score": 7,
       "type": "FLIP"
     },
     {
-      "strike": 681.0,
-      "tags": "Gamma Flip + HVL + Intraday",
-      "score": 3,
+      "strike": 680.0,
+      "tags": "Agg CW + Top 10 GEX + Top 10 GEX + Top 10 GEX",
+      "score": 4,
+      "type": "CALL"
+    },
+    {
+      "strike": 677.0,
+      "tags": "Gamma Flip + Top 10 GEX + HVL + Intraday",
+      "score": 4,
       "type": "FLIP"
     },
     {
-      "strike": 682.0,
-      "tags": "Gamma Flip + HVL + Intraday",
-      "score": 3,
+      "strike": 675.0,
+      "tags": "Gamma Flip + Top 10 GEX + Top 10 GEX + HVL",
+      "score": 4,
       "type": "FLIP"
     },
     {
-      "strike": 683.0,
-      "tags": "Gamma Flip + HVL + Intraday",
-      "score": 3,
-      "type": "FLIP"
-    },
-    {
-      "strike": 685.0,
-      "tags": "Gamma Flip + Top 10 GEX + HVL",
-      "score": 3,
-      "type": "FLIP"
-    },
-    {
-      "strike": 700.0,
-      "tags": "Agg CW + Top 10 GEX + Top 10 GEX",
+      "strike": 679.0,
+      "tags": "0DTE CW + Top 10 GEX + Intraday",
       "score": 3,
       "type": "CALL"
     },
     {
-      "strike": 679.0,
-      "tags": "Gamma Flip + Intraday",
-      "score": 2,
+      "strike": 676.0,
+      "tags": "Gamma Flip + HVL + Intraday",
+      "score": 3,
       "type": "FLIP"
     },
     {
-      "strike": 690.0,
-      "tags": "Gamma Flip + Top 10 GEX",
-      "score": 2,
+      "strike": 674.0,
+      "tags": "Gamma Flip + HVL + Intraday",
+      "score": 3,
       "type": "FLIP"
     },
     {
@@ -56,12 +50,18 @@
       "type": "FLIP"
     },
     {
-      "strike": 660.0,
-      "tags": "Gamma Flip + Top 10 GEX",
+      "strike": 652.0,
+      "tags": "Gamma Flip + Max Pain",
+      "score": 2,
+      "type": "FLIP"
+    },
+    {
+      "strike": 620.0,
+      "tags": "Gamma Flip + Min D1",
       "score": 2,
       "type": "FLIP"
     }
   ],
-  "updated": "23:24:35",
-  "is_0dte": false
+  "updated": "23:08:21",
+  "is_0dte": true
 }
